@@ -1,5 +1,0 @@
-package com.LoginRegister.example.request;
-
-public class LoginRequest {
-
-}
