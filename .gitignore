@@ -1,3 +1,22 @@
+# Eclipse
+
 .metadata/
-node_modules/
+*.log
+
+# Java
+
 target/
+bin/
+
+# Node
+
+node_modules/
+
+# VS Code
+
+.vscode/
+
+# OS files
+
+.DS_Store
+Thumbs.db
